@@ -1,12 +1,11 @@
 Welcome to the subjectivegame wiki!
 
-#This is a test!
+<em>Ideas and preliminary planning</em>
 
-<em>Testing emphasis</em>
-
-**Interest:**
+Interest:
 * Idea: A Dark Room - Text based
 * Idea: text based choice game with theme of platforming - text form blocks
 
-Audio: 
-Graphics:
+Things to note:
+* audio
+* video
