@@ -5,6 +5,6 @@ Welcome to the subjectivegame wiki!
 <em>Testing emphasis</em>
 
 **Interest:**
-Idea: A Dark Room - Text based
-Idea: text based choice game with theme of platforming - text form blocks
+* Idea: A Dark Room - Text based
+* Idea: text based choice game with theme of platforming - text form blocks
 
