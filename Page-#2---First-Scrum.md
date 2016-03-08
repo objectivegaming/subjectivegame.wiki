@@ -12,4 +12,8 @@
 - Get some basic graphics
 
 <em> What we got accomplished </em>
-- (too be filled out at the end of class)
+- Sketched out some basic choice screens
+- Got cookie code working (yay!)
+- Started working on some decision making code
+- Started working on the Plot outline for the story
+- Decided on the story (Medieval theme) 
