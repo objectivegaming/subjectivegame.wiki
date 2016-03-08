@@ -1,6 +1,4 @@
-Welcome to the subjectivegame wiki!
-
-<em>Ideas and preliminary planning</em>
+## Ideas and preliminary planning
 
 **Original Idea's:**
 - A Dark Room - Text based
