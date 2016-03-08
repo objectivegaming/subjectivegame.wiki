@@ -4,6 +4,7 @@
 - Finalize our ideas
 - Get a piece of text based Javascript code working on an HTML page
 - Start writing out our story
+- Learn how to push code to Github
 
 <em> Stretch Goals </em>
 - Incorporate user input into our code
