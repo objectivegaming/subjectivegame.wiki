@@ -6,10 +6,6 @@
 - Start writing out our story
 - Learn how to push code to Github
 
-<em> Stretch Goals </em>
-- Incorporate user input into our code
-- Get some basic graphics
-
 <em> What we got accomplished </em>
 - Sketched out some basic choice screens
 - Got cookie code working (yay!)
