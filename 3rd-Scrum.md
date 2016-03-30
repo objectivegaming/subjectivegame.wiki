@@ -14,4 +14,4 @@ Today we decided to stick with the iterative style of the Scrum SDLC and change 
 - Created an algorithm that changes words with other words (Camraan)
 - Started to create an associated array algorithm (Camraan)
 - Updated and revamped the documentation process on Github (Campbell)
-- Worked on modifying a website template to serve our needs (Zhouen)
+- Worked on modifying and customizing a website template to serve our needs (Zhuoen)
