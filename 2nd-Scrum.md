@@ -5,10 +5,6 @@
 - Use choice mechanisms in Javascript code
 - Make some changes to existing code that we have
 
-<em> Stretch Goals </em>
-- Get graphics working 
-- Finalize the layout for the website
-
 <em> What we accomplished today </em>
 - Choice mechanism works now! (Camran and Zhuoen)
 - Got some basic HTML and CSS working on a webpage (Campbell)
