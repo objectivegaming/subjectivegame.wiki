@@ -1,4 +1,3 @@
-## Scrum Number One
 ### Tuesday March 8th, 2016
 
 <em> What we want to get accomplished </em>
