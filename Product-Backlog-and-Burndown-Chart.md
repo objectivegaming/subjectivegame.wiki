@@ -6,5 +6,5 @@
 - Make sure that the website only accepts .txt files for text that will be translated by the website
 - Have a nice looking website 
 
-#### <em> Burndown Chart </em>
+##### <em> Burndown Chart </em>
 [Link to the burndown chart](http://i.imgur.com/CbIce9P.png)
